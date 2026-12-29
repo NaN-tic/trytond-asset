@@ -260,3 +260,15 @@ class AssetAddress(AssetAssignmentMixin):
                         sql_table.from_date],
                     [[asset_id, address_id, date.min]]))
             table.drop_column('address')
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.address:
+            parts.append(self.address.rec_name)
+        if self.from_date is not None:
+            parts.append(str(self.from_date))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('address.rec_name', *clause[1:])]
