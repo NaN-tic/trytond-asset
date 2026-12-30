@@ -209,3 +209,23 @@ msgstr "Configuración activos"
 msgctxt "view:asset:"
 msgid "Addresses"
 msgstr "Direcciones"
+
+msgctxt "field:asset.configuration.sequence,asset_sequence:"
+msgid "Asset Sequence"
+msgstr "Secuencia de activos"
+
+msgctxt "model:asset,string:"
+msgid "Asset"
+msgstr "Activo"
+
+msgctxt "model:asset.configuration,string:"
+msgid "Asset Configuration"
+msgstr "Configuración de activos"
+
+msgctxt "model:asset.configuration.sequence,string:"
+msgid "Asset Configuration Sequence"
+msgstr "Secuencia de configuración de activos"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset"
+msgid " Asset Rule Group Company "
+msgstr " Grupo de reglas de activos por empresa "
