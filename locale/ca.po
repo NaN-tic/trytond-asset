@@ -209,3 +209,23 @@ msgstr "Configuració actius"
 msgctxt "view:asset:"
 msgid "Addresses"
 msgstr "Adreces"
+
+msgctxt "field:asset.configuration.sequence,asset_sequence:"
+msgid "Asset Sequence"
+msgstr "Seqüència d’actius"
+
+msgctxt "model:asset,string:"
+msgid "Asset"
+msgstr "Actiu"
+
+msgctxt "model:asset.configuration,string:"
+msgid "Asset Configuration"
+msgstr "Configuració d’actius"
+
+msgctxt "model:asset.configuration.sequence,string:"
+msgid "Asset Configuration Sequence"
+msgstr "Seqüència de configuració d'actius"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset"
+msgid " Asset Rule Group Company "
+msgstr " Grup de regles d'actius per empresa "
